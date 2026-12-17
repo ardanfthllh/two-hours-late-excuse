@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write one two-hours-late excuse text (dream-me took the notes)."""
+"""Write one two-hours-late excuse text (dream-me took the meeting notes)."""
 
 import os
 from pathlib import Path
